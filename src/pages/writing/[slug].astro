@@ -28,6 +28,7 @@ const isBn = d.lang === 'bn';
         <div class="post-head__inner">
           <p class="post-head__meta">
             <span class="label label--accent">{armLabel(d.arm)}</span>
+            {d.type && <span class="label">{d.type}</span>}
             {
               series && (
                 <a class:list={['label', 'post-head__series', { bn: series.bn }]} href={href(series.href)}>

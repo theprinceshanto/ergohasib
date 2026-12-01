@@ -30,6 +30,7 @@ const writing = defineCollection({
     date: z.coerce.date(),
     arm: z.enum(['ai-ml', 'software', 'philosophy']),
     series: z.enum(['existential-debugging', 'accidental-entrepreneur']).optional(), // see series in src/data/site.ts
+    type: z.enum(['note', 'log', 'essay']).optional(),
     lang: z.enum(['en', 'bn']).default('en'),
     draft: z.boolean().default(false),
   }),

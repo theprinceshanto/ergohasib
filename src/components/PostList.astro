@@ -21,6 +21,7 @@ const H = headingLevel;
           <span class="post__meta">
             <time datetime={post.data.date.toISOString().slice(0, 10)}>{formatDate(post.data.date)}</time>
             <span class="post__arm">{armLabel(post.data.arm)}</span>
+            {post.data.type && <span class="post__type">{post.data.type}</span>}
             {post.data.series && (
               <span class="post__series">{seriesInfo(post.data.series)?.name}</span>
             )}
@@ -62,6 +63,9 @@ const H = headingLevel;
   .post__arm {
     color: var(--accent-text);
     font-weight: 500;
+  }
+  .post__type {
+    text-transform: capitalize;
   }
   .post__title {
     font-size: clamp(1.375rem, 1.1rem + 0.9vw, 1.875rem);
