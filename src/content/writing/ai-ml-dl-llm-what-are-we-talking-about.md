@@ -16,7 +16,7 @@ So here is the family tree.
 
 At the top is AI, which is a broad field rather than one algorithm or technology. Its aim is to give computers the ability to do things people use intelligence for: reasoning, decision-making, planning, problem-solving. A chess player, a self-driving car and an intelligent robot can all be examples.
 
-An AI system does not always learn from data. Some work from predefined rules and logical reasoning, a little like the person who offers the same three pieces of advice for every problem in life.
+An AI system does not always learn from data. Some work from predefined rules and logical reasoning, a little like the person who offers the same three pieces of advice for every problem in life. The part that does learn comes next.
 
 ### Machine learning
 
@@ -24,23 +24,23 @@ Machine learning is a subset of AI.
 
 In traditional programming, you write the rules and the computer follows them to produce an output. In machine learning, instead of writing every rule by hand, you let the system find patterns in data.
 
-Take spam detection. Traditionally you would write conditions describing what spam looks like. With machine learning you show a model many spam and non-spam emails, it learns the patterns, and then it tries to classify new messages. We are teaching the machine to work answers out from examples rather than memorising them. The idea might have been interesting for education systems too.
+Take spam detection. Traditionally you would write conditions describing what spam looks like. With machine learning you show a model many spam and non-spam emails, it learns the patterns, and then it tries to classify new messages. We are teaching the machine to work answers out from examples rather than memorising them. The idea might have been interesting for education systems too. Stack enough layers and it changes its name.
 
 ### Deep learning
 
 Inside machine learning sits deep learning, which uses artificial neural networks with many layers. The layers learn increasingly rich representations of the data. In an image model, early layers can pick up simple features such as edges and textures, and later layers combine them into shapes and objects.
 
-"Deep" refers to the depth of the network. It does not mean the machine is thinking deeply about life. I was a little hopeful when I first heard the name.
+"Deep" refers to the depth of the network. It does not mean the machine is thinking deeply about life. I was a little hopeful when I first heard the name. It can, however, make things.
 
 ### Generative AI, foundation models and LLMs
 
 Many machine learning models classify data or make predictions. Generative AI uses learned patterns to create new content: text, images, audio, video or code. Most of today's generative AI is built on deep learning.
 
-A foundation model is trained on broad data and can then be used or adapted for many kinds of task. A large language model, or LLM, is a model of language, usually built with deep learning, and often a foundation model. It has learned the patterns of language well enough to hold a conversation, and it can state false information with great confidence. Integration with human civilisation has gone rather well.
+A foundation model is trained on broad data and can then be used or adapted for many kinds of task. A large language model, or LLM, is a model of language, usually built with deep learning, and often a foundation model. It has learned the patterns of language well enough to hold a conversation, and it can state false information with great confidence. Integration with human civilisation has gone rather well. Tidy as the tree is, it is not perfect.
 
 ### Not a perfect tree
 
-The hierarchy is a useful simplification, not a strict one. Not every generative model uses deep learning, and not every foundation model is a language model. The terms describe overlapping ideas at different levels.
+The hierarchy is a useful simplification, not a strict one. Not every generative model uses deep learning, and not every foundation model is a language model. The terms describe overlapping ideas at different levels. Which leaves the question the tree cannot answer.
 
 ### The question underneath
 

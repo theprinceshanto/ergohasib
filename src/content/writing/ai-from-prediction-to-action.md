@@ -12,7 +12,7 @@ First we taught machines to estimate what might happen. Then we taught them what
 
 Humanity, meanwhile, has yet to decide what to eat for lunch on Friday.
 
-One useful way to sort modern AI is by what it does: it predicts, it generates, or it acts.
+One useful way to sort modern AI is by what it does: it predicts, it generates, or it acts. Start with the guess.
 
 ### Predictive AI: what is likely?
 
@@ -22,7 +22,7 @@ In the common supervised case, a model is shown many past examples together with
 
 In short, it studies past behaviour to make a guess about future behaviour. Much like relatives, except that it looks at some data first.
 
-The limit: the output is an estimate, not a fact. It can raise false alarms, miss real ones and get worse when the world stops resembling the data it learned from.
+The limit: the output is an estimate, not a fact. It can raise false alarms, miss real ones and get worse when the world stops resembling the data it learned from. A guess, however, makes nothing.
 
 ### Generative AI: what could be made?
 
@@ -32,7 +32,7 @@ It has not left prediction behind. A large language model writes by repeatedly p
 
 A predictive model might estimate whether your book will sell. A generative model can help you write it. Whether anyone reads it remains an existential crisis.
 
-The limit: fluent is not the same as true. A generated answer can sound certain and be wrong, and generated code can look reasonable and fail.
+The limit: fluent is not the same as true. A generated answer can sound certain and be wrong, and generated code can look reasonable and fail. And both still wait for someone to ask.
 
 ### Agentic AI: what should be done next?
 
@@ -46,7 +46,7 @@ The limit: mistakes can build on each other across many steps, and passing a tes
 
 ### Not three separate boxes
 
-These are not strict stages, and the newer kinds have not replaced the older one. Agentic systems commonly use a generative model to decide what to do, and may call a predictive model as one of their tools. Real products often combine all three.
+These are not strict stages, and the newer kinds have not replaced the older one. Agentic systems commonly use a generative model to decide what to do, and may call a predictive model as one of their tools. Real products often combine all three. Which leaves a question none of them answers.
 
 ### The question left over
 
