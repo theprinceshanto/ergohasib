@@ -7,7 +7,7 @@ export const cvTitle = 'Machine learning engineering';
 export const cvLocation = 'Dhaka, Bangladesh';
 
 export const profile =
-  'Mathematics graduate who builds and ships live software: a SaaS platform for public leaders and a privacy-first Android app, including an on-device machine learning classifier. I combine strong quantitative foundations with the discipline of software quality assurance, and take models from data to production.';
+  'Mathematics graduate who builds software: a SaaS platform for public leaders, now in development, and a shipped privacy-first Android app, including an on-device machine learning classifier. I combine strong quantitative foundations with the discipline of software quality assurance, and take models from data to production.';
 
 export const experience = [
   {
@@ -16,10 +16,10 @@ export const experience = [
     place: '',
     dates: 'October 2026 – present',
     points: [
-      'Jonodut (civic tech SaaS): built and deployed a multi-tenant web publishing and constituent management platform for public leaders in Bangladesh, with bilingual (Bangla and English) drafting, staging and publishing workflows, and verified identity badges.',
+      'Jonodut (civic tech SaaS): building a multi-tenant web publishing and constituent management platform for public leaders in Bangladesh, with bilingual (Bangla and English) drafting, staging and publishing workflows, and verified identity badges.',
       'Built zero-custody donation tracking and a unified inbox for volunteers, event sign-ups and messages; donations are verified directly against bank and mobile-wallet records, and the platform never holds funds.',
       'Reelock (Android): built and shipped an offline-first digital wellness app that blocks short-form video feeds, distracting apps, adult domains and notification noise on the device.',
-      'Kept Reelock fully on-device with no backend, and the SaaS deployments reliable, through rigorous testing and AI-assisted development.',
+      'Kept Reelock fully on-device with no backend, and the SaaS well tested, through rigorous testing and AI-assisted development.',
     ],
   },
   {
