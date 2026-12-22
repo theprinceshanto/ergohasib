@@ -7,9 +7,9 @@ export const site = {
   fullName: 'Hasib',
   title: 'hasib — machine learning engineering',
   description:
-    'Hasib builds machine learning systems, from data to deployment, and writes about AI/ML, software and philosophy.',
-  heroLine: 'Machine learning systems, from data to deployment.',
-  heroLineIsDraft: true,
+    'Hasib builds real products with machine learning inside, and writes about AI/ML, software and philosophy.',
+  heroLine: 'Real products, with machine learning inside.',
+  heroLineIsDraft: false,
   email: 'ergohasib@gmail.com' as string | null,
   github: 'https://github.com/theprinceshanto' as string | null,
   linkedin: 'https://www.linkedin.com/in/ergohasib' as string | null,

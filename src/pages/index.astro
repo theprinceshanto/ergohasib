@@ -13,10 +13,11 @@ const featured = work.filter((p) => p.data.featured).slice(0, 3);
 const posts = (await getPosts()).slice(0, 2);
 const featuredProducts = (await getProducts()).filter((p) => p.data.featured).slice(0, 3);
 
-// Split the hero line so its last two words get the red-pencil underline.
+// Split the hero line so its two words before the last get the red-pencil underline.
 const words = site.heroLine.replace(/\.$/, '').split(' ');
-const heroStart = words.slice(0, -2).join(' ');
-const heroEnd = words.slice(-2).join(' ');
+const heroStart = words.slice(0, -3).join(' ');
+const heroEnd = words.slice(-3, -1).join(' ');
+const heroTail = words.slice(-1).join(' ');
 ---
 
 <Base>
@@ -32,7 +33,7 @@ const heroEnd = words.slice(-2).join(' ');
       </div>
       <div class="hero__body">
         <h1 id="hero-title" class="hero__title rise rise-2">
-          {heroStart} <span class="pencil">{heroEnd}</span>.
+          {heroStart} <span class="pencil">{heroEnd}</span> {heroTail}.
         </h1>
         <p class="lede rise rise-3">
           I build products and put machine learning inside them, judged honestly. Background in
