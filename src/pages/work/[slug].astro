@@ -75,7 +75,7 @@ const sections = headings.filter((h) => h.depth === 2);
                 Repository<span class="visually-hidden"> (opens in a new tab)</span>
               </a>
             ) : (
-              <span class="muted">Repository when published</span>
+              <span class="muted">{d.private ? 'Code is private' : 'Repository when published'}</span>
             )}
             {d.demo ? (
               <a class="link" href={d.demo} target="_blank" rel="noopener">

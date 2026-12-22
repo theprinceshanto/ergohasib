@@ -28,7 +28,7 @@ export const arms = [
   {
     key: 'ai-ml',
     label: 'AI/ML',
-    line: 'Models with code, tests, honest evaluation and a demo you can try.',
+    line: 'Machine learning inside real products, judged honestly.',
   },
   {
     key: 'software',
@@ -65,6 +65,7 @@ export type ArmKey = (typeof arms)[number]['key'];
 export const armLabel = (k: string) => arms.find((a) => a.key === k)?.label ?? k;
 
 export const kinds = [
+  { key: 'products', label: 'Products', singular: 'Product' },
   { key: 'models', label: 'Models', singular: 'Model' },
   { key: 'pipelines', label: 'Pipelines', singular: 'Pipeline' },
   { key: 'agents', label: 'Agents', singular: 'Agent' },
@@ -80,7 +81,7 @@ export const productKindLabel = (k: string) => productKinds.find((x) => x.key ==
 export const kindLabel = (k: string) => kinds.find((x) => x.key === k)?.singular ?? k;
 
 export const nav = [
-  { href: '/work', label: 'Work', hint: 'ML projects' },
+  { href: '/work', label: 'Work', hint: 'Projects' },
   { href: '/products', label: 'Products', hint: 'Aelnir' },
   { href: '/writing', label: 'Writing', hint: 'Notes, essays' },
   { href: '/about', label: 'About', hint: 'Story, CV' },
@@ -89,7 +90,7 @@ export const nav = [
 /** Social profiles in display order. Null entries are skipped everywhere. */
 export const socials = [
   { label: 'LinkedIn', url: site.linkedin, note: 'Posts, projects and updates' },
-  { label: 'GitHub', url: site.github, note: 'Code for every project' },
+  { label: 'GitHub', url: site.github, note: 'Code and repositories' },
   { label: 'X', url: site.x, note: 'Short notes' },
   { label: 'YouTube', url: site.youtube, note: 'Demos and walkthroughs' },
   { label: 'Facebook', url: site.facebook, note: 'Writing and personal news' },

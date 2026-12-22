@@ -10,7 +10,7 @@ const work = defineCollection({
     code: z.string(), // "P1"
     title: z.string(),
     deck: z.string(), // one-sentence summary
-    kind: z.enum(['models', 'pipelines', 'agents']),
+    kind: z.enum(['products', 'models', 'pipelines', 'agents']),
     status: z.enum(['Live', 'In progress', 'Planned']),
     order: z.number(),
     featured: z.boolean().default(false),
@@ -19,6 +19,7 @@ const work = defineCollection({
     target: z.string().optional(), // when it is due
     repo: z.string().url().optional(),
     demo: z.string().url().optional(),
+    private: z.boolean().default(false), // the code is not public
   }),
 });
 
